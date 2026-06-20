@@ -29,6 +29,7 @@ module com.apptasticsoftware.rssreader {
     requires java.net.http;
     requires java.xml;
     requires java.logging;
+    requires jdk.httpserver;
 
     exports com.apptasticsoftware.rssreader;
     exports com.apptasticsoftware.rssreader.util;
